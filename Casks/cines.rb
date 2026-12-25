@@ -6,13 +6,13 @@
 # One url rather than on_intel/on_arm blocks, because the disk image holds a
 # universal binary.
 cask "cines" do
-  version "1.0.0"
-  sha256 "20fc7b9050670673042eecd615790bb3e57f64b949d71e2fe45102a4314ab649"
+  version "1.1.0"
+  sha256 "cb4ed8692e0238c1a7d3a5ac94f7a474756fc409f4763e4b04dff0de8393da97"
 
-  url "https://github.com/sanketsudake/CHESS-in-Qt/releases/download/v#{version}/CINES-#{version}-macos-universal.dmg"
+  url "https://github.com/sanketsudake/CINES/releases/download/v#{version}/CINES-#{version}-macos-universal.dmg"
   name "CINES"
   desc "Two player chess"
-  homepage "https://github.com/sanketsudake/CHESS-in-Qt"
+  homepage "https://github.com/sanketsudake/CINES"
 
   livecheck do
     url :url
