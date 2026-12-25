@@ -6,8 +6,8 @@
 # One url rather than on_intel/on_arm blocks, because the disk image holds a
 # universal binary.
 cask "cines" do
-  version "1.2.0"
-  sha256 "1c5d38d0ca255a36803c40dcaf9aac8162603f697ee3eecf375481003d902935"
+  version "1.3.0"
+  sha256 "69fddbfa99f408064e74a7c1c2ddc540cc734c3ee851fd801826ca06d087f5d9"
 
   url "https://github.com/sanketsudake/CINES/releases/download/v#{version}/CINES-#{version}-macos-universal.dmg"
   name "CINES"
