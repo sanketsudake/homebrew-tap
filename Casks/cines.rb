@@ -6,12 +6,12 @@
 # One url rather than on_intel/on_arm blocks, because the disk image holds a
 # universal binary.
 cask "cines" do
-  version "1.5.1"
-  sha256 "453a81e5704d42ee3bbfdc185cc2131231a345b65a447608a6e52865bbf9cfe6"
+  version "1.5.2"
+  sha256 "361b3154c85d2349dc2f1d10e409e03607c243ec62440756d17999d47687261b"
 
   url "https://github.com/sanketsudake/CINES/releases/download/v#{version}/CINES-#{version}-macos-universal.dmg"
   name "CINES"
-  desc "Two player chess"
+  desc "Offline chess with computer play, puzzles and game review"
   homepage "https://github.com/sanketsudake/CINES"
 
   livecheck do
@@ -23,10 +23,7 @@ cask "cines" do
 
   app "CINES.app"
 
-  # The disk image is not signed with an Apple Developer ID, so macOS files it
-  # under quarantine and refuses to open it. Homebrew installs are explicit
-  # enough to clear that; a direct download is not, which is why the release
-  # notes tell those users to right-click and Open instead.
+  # The app has an ad hoc signature until Developer ID signing is available.
   #
   # must_succeed: false keeps the old `system_command` tolerance -- xattr exits
   # non-zero when the path is missing, and that should not fail an install.
